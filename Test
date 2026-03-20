@@ -1,0 +1,21 @@
+script run for brainrot
+-- Updated and functional loadstring
+local scriptUrl = "https://raw.githubusercontent.com/mglalma019-design/J/ab30e9c723679df82fe5b7b3a9e3cc16012f83d2/Yyy"
+
+local success, result = pcall(function()
+    return loadstring(game:HttpGet(scriptUrl))()
+end)
+
+if not success then
+    warn("Failed to execute script: " .. tostring(result))
+end
+
+universal script 
+-- This is the fixed loadstring for your GitHub link
+local success, err = pcall(function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/mglalma019-design/J/ab30e9c723679df82fe5b7b3a9e3cc16012f83d2/Yyy"))()
+end)
+
+if not success then
+    warn("Failed to load script: " .. err)
+end
